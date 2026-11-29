@@ -261,3 +261,44 @@ domain:dnevnik.ru
 domain:express.ms
 domain:sferum.ru
 domain:gibdd.ru
+
+# === Операторы связи: согласовано 2026-11-29 (changes/2026-11-29-v2fly-gov-operators.md) ===
+# МГТС (v2fly mts-ru, 96d9c68b)
+domain:mgts.ru
+domain:spd-mgts.ru
+# МегаФон (v2fly #4327)
+domain:megafon.cloud
+domain:megapbx.ru
+domain:megatech-it.ru
+domain:mobileid.ru
+domain:multifon.ru
+# Ростелеком (v2fly #4327)
+domain:o7.com
+domain:onlime.ru
+domain:rostelecom-rb.ru
+domain:xn--e1aapchhekkk.xn--p1ai
+# ТТК (v2fly #4327)
+domain:baikal-ttk.ru
+domain:kttk.ru
+domain:myttk.ru
+domain:sakhttk.ru
+domain:ttc-net.ru
+domain:ttk.ru
+domain:ttkdv.ru
+domain:zsttk.net
+# Региональные провайдеры (v2fly #4327)
+domain:cnt.ru
+domain:goodline.info
+domain:goodline.ru
+domain:is74.ru
+domain:letai.ru
+domain:lovit.ru
+domain:miranda-media.ru
+domain:novotelecom.ru
+domain:podryad.tv
+domain:redcom.ru
+domain:redcom.net
+domain:sknt.ru
+domain:skynet.ru
+domain:tattelecom.ru
+domain:vladlink.ru

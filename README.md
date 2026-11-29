@@ -44,7 +44,7 @@ CDN и клиент могут кэшировать файлы. После об�
 
 ## Категории geosite
 
-В текущей сборке **63 категории и 12793 записей по всем категориям**. Счётчики взяты из бинарника после include и оптимизации; это не число уникальных сайтов, поскольку категории пересекаются.
+В текущей сборке **63 категории и 13410 записей по всем категориям**. Счётчики взяты из бинарника после include и оптимизации; это не число уникальных сайтов, поскольку категории пересекаются.
 
 Название категории ведёт к полному исходному списку. В таблицах приведены примеры реально присутствующих правил: имя без префикса означает `domain:` (домен и поддомены), `full:` означает только точный хост; счётчики и SHA256 также доступны в [CATEGORY_STATS.md](./CATEGORY_STATS.md).
 
@@ -52,11 +52,11 @@ CDN и клиент могут кэшировать файлы. После об�
 
 | Категория / полный список | Правил в сборке | Домены и примеры правил | Покрытие |
 |---|---:|---|---|
-| [`category-ru-whitelist`](./data-geosite/category-ru-whitelist) | 643 | `wildberries.ru`, `domlenta.ru`, `lenta.tech`, `ivi.tv`, `gosuslugi.ru` | Согласованный набор RU-сервисов и зависимостей через include |
-| [`ru-whitelist-extended`](./data-geosite/ru-whitelist-extended) | 167 | `domlenta.ru`, `lenta.tech`, `full:lenta.digift.ru`, `ivi.tv`, `mymts.ru` | Дополнительные сервисы, включая Дом Лента, Иви, МТС, ретейл и госресурсы |
-| [`category-gov-ru`](./data-geosite/category-gov-ru) | 119 | `gov.ru`, `gosuslugi.ru`, `nalog.ru`, `cbr.ru`, `mos.ru` | Государственные, региональные и связанные социальные ресурсы |
+| [`category-ru-whitelist`](./data-geosite/category-ru-whitelist) | 946 | `wildberries.ru`, `domlenta.ru`, `lenta.tech`, `ivi.tv`, `gosuslugi.ru` | Согласованный набор RU-сервисов и зависимостей через include |
+| [`ru-whitelist-extended`](./data-geosite/ru-whitelist-extended) | 201 | `domlenta.ru`, `lenta.tech`, `full:lenta.digift.ru`, `ivi.tv`, `mymts.ru` | Дополнительные сервисы, включая Дом Лента, Иви, МТС, ретейл и госресурсы |
+| [`category-gov-ru`](./data-geosite/category-gov-ru) | 388 | `gov.ru`, `gosuslugi.ru`, `nalog.ru`, `cbr.ru`, `mos.ru` | Государственные, региональные и связанные социальные ресурсы |
 | [`category-ru`](./data-geosite/category-ru) | 111 | `ru`, `su`, `xn--p1ai`, `moscow`, `tatar` | Широкие RU-анкоры и доменные зоны; не точечный whitelist |
-| [`category-ru-all`](./data-geosite/category-ru-all) | 170 | `ru`, `su`, `xn--p1ai`, `yandex.com`, `psk` | Мета-категория с широкими RU-правилами и сервисными include; не синоним whitelist |
+| [`category-ru-all`](./data-geosite/category-ru-all) | 181 | `ru`, `su`, `xn--p1ai`, `yandex.com`, `psk` | Мета-категория с широкими RU-правилами и сервисными include; не синоним whitelist |
 
 ### Крупные RU-сервисы
 

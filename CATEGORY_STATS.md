@@ -6,9 +6,9 @@
 
 ## geosite.dat
 
-Категорий: 63. Записей по всем категориям: 12793 доменных правил. Размер: 268526 байт.
+Категорий: 63. Записей по всем категориям: 13410 доменных правил. Размер: 279378 байт.
 
-SHA256: `4d7f96727c444a0b592779d7e5314ac2f0f1cb90f8d33cc7b5f056ef723392a1`.
+SHA256: `65683a8805fa8b29e890dc3980edd56fa3b75a31b973d073ca186d3a23892d1d`.
 
 | Категория | Строк исходника без комментариев | Записей в бинарнике |
 |---|---:|---:|
@@ -24,10 +24,10 @@ SHA256: `4d7f96727c444a0b592779d7e5314ac2f0f1cb90f8d33cc7b5f056ef723392a1`.
 | `beats` | 716 | 716 |
 | `blogspot` | 76 | 76 |
 | `category-ban-ru` | 7742 | 7029 |
-| `category-gov-ru` | 119 | 119 |
+| `category-gov-ru` | 388 | 388 |
 | `category-ru` | 287 | 111 |
-| `category-ru-all` | 20 | 170 |
-| `category-ru-whitelist` | 25 | 643 |
+| `category-ru-all` | 20 | 181 |
+| `category-ru-whitelist` | 25 | 946 |
 | `dart` | 3 | 3 |
 | `dzen` | 2 | 2 |
 | `fastlane` | 2 | 2 |
@@ -62,7 +62,7 @@ SHA256: `4d7f96727c444a0b592779d7e5314ac2f0f1cb90f8d33cc7b5f056ef723392a1`.
 | `ru-retail-extra` | 2 | 2 |
 | `ru-transport` | 6 | 6 |
 | `ru-tv` | 22 | 22 |
-| `ru-whitelist-extended` | 175 | 167 |
+| `ru-whitelist-extended` | 209 | 201 |
 | `rutube` | 4 | 4 |
 | `swift` | 4 | 4 |
 | `telegram` | 21 | 21 |
