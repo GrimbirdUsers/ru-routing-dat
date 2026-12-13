@@ -105,6 +105,14 @@ def render():
     return "\n".join(lines)
 
 
+CHECKSUM_FILES = ("geoip.dat", "geosite.dat")
+
+
+def checksum_text(name):
+    """Bare lowercase SHA-256 hex digest, 64 chars, no filename or newline."""
+    return hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
+
+
 if __name__ == "__main__":
     from readme_tables import updated_readme
 
@@ -117,8 +125,15 @@ if __name__ == "__main__":
     if args.check:
         assert output.read_text() == text, "CATEGORY_STATS.md is stale"
         assert (ROOT / "README.md").read_text() == readme, "README tables are stale"
+        for name in CHECKSUM_FILES:
+            side = ROOT / f"{name}.sha256"
+            assert side.is_file(), f"{side.name} is missing"
+            assert side.read_bytes() == checksum_text(name).encode(), f"{side.name} is stale or malformed"
         print("PASS: build statistics and README tables match current files")
+        print("PASS: geoip.dat.sha256 and geosite.dat.sha256 match current builds")
     else:
         output.write_text(text)
         (ROOT / "README.md").write_text(readme)
-        print(f"Generated {output.name} and README routing tables")
+        for name in CHECKSUM_FILES:
+            (ROOT / f"{name}.sha256").write_bytes(checksum_text(name).encode())
+        print(f"Generated {output.name}, README routing tables and .sha256 files")

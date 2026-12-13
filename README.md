@@ -26,6 +26,17 @@ https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geosite.dat
 https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geoip.dat
 ```
 
+Рядом с базами лежат контрольные суммы `geoip.dat.sha256` и `geosite.dat.sha256`. В каждом файле только SHA-256 в виде 64 шестнадцатеричных символов в нижнем регистре, без имени файла и перевода строки. Клиент может сначала скачать маленький `.sha256`, сравнить его с хешем локальной базы и не загружать `.dat`, если хеш не изменился:
+
+```text
+https://cdn.jsdelivr.net/gh/GrimbirdUsers/ru-routing-dat@main/geosite.dat.sha256
+https://cdn.jsdelivr.net/gh/GrimbirdUsers/ru-routing-dat@main/geoip.dat.sha256
+https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geosite.dat.sha256
+https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geoip.dat.sha256
+```
+
+Файлы создаёт `scripts/build_metadata.py`, а `scripts/build_metadata.py --check` проверяет их соответствие текущим базам.
+
 CDN и клиент могут кэшировать файлы. После обновления правил обновите базу в клиенте; после изменения самого профиля импортируйте обновлённый профиль.
 
 ## Профили и границы изменений
@@ -237,6 +248,8 @@ rules:
 ```text
 ├── geosite.dat                 # Собственная сборка доменных категорий
 ├── geoip.dat                   # Собственная сборка IP-категорий
+├── geosite.dat.sha256          # SHA-256 geosite.dat (64 hex-символа)
+├── geoip.dat.sha256            # SHA-256 geoip.dat (64 hex-символа)
 ├── data-geosite/               # Полные исходные списки доменов и include
 ├── data-geoip/                 # Полные исходные списки CIDR
 ├── HAPP/                      # JSON, deeplink и QR профилей Happ
@@ -245,7 +258,7 @@ rules:
 ├── CATEGORY_STATS.md           # Полная статистика и SHA256 сборок
 ├── HAPP_INCY_USAGE.md           # Инструкция по профилям
 ├── changes/                   # Согласованные изменения
-├── scripts/build_metadata.py   # Обновление статистики и таблиц README
+├── scripts/build_metadata.py   # Статистика, таблицы README и .sha256
 ├── scripts/readme_tables.py    # Генератор подробных таблиц
 ├── scripts/build_default_links.py
 └── scripts/validate_abc.py      # Проверки правил, профилей и документации
