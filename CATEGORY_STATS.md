@@ -6,9 +6,9 @@
 
 ## geosite.dat
 
-Категорий: 63. Записей по всем категориям: 13410 доменных правил. Размер: 279378 байт.
+Категорий: 63. Записей по всем категориям: 13412 доменных правил. Размер: 279414 байт.
 
-SHA256: `65683a8805fa8b29e890dc3980edd56fa3b75a31b973d073ca186d3a23892d1d`.
+SHA256: `986c437e8dffc656ba8c0d894057a0d150d1a70ddfe14d8f15ac42e60694aba6`.
 
 | Категория | Строк исходника без комментариев | Записей в бинарнике |
 |---|---:|---:|
@@ -27,7 +27,7 @@ SHA256: `65683a8805fa8b29e890dc3980edd56fa3b75a31b973d073ca186d3a23892d1d`.
 | `category-gov-ru` | 388 | 388 |
 | `category-ru` | 287 | 111 |
 | `category-ru-all` | 20 | 181 |
-| `category-ru-whitelist` | 25 | 946 |
+| `category-ru-whitelist` | 25 | 947 |
 | `dart` | 3 | 3 |
 | `dzen` | 2 | 2 |
 | `fastlane` | 2 | 2 |
@@ -45,7 +45,7 @@ SHA256: `65683a8805fa8b29e890dc3980edd56fa3b75a31b973d073ca186d3a23892d1d`.
 | `icloudprivaterelay` | 3 | 3 |
 | `itunes` | 52 | 52 |
 | `kaggle` | 4 | 4 |
-| `mailru-group` | 61 | 70 |
+| `mailru-group` | 62 | 71 |
 | `ok` | 9 | 9 |
 | `okko` | 7 | 7 |
 | `opensourceinsights` | 4 | 4 |
