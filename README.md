@@ -55,7 +55,7 @@ CDN и клиент могут кэшировать файлы. После об�
 
 ## Категории geosite
 
-В текущей сборке **63 категории и 13412 записей по всем категориям**. Счётчики взяты из бинарника после include и оптимизации; это не число уникальных сайтов, поскольку категории пересекаются.
+В текущей сборке **63 категории и 13414 записей по всем категориям**. Счётчики взяты из бинарника после include и оптимизации; это не число уникальных сайтов, поскольку категории пересекаются.
 
 Название категории ведёт к полному исходному списку. В таблицах приведены примеры реально присутствующих правил: имя без префикса означает `domain:` (домен и поддомены), `full:` означает только точный хост; счётчики и SHA256 также доступны в [CATEGORY_STATS.md](./CATEGORY_STATS.md).
 
@@ -63,7 +63,7 @@ CDN и клиент могут кэшировать файлы. После об�
 
 | Категория / полный список | Правил в сборке | Домены и примеры правил | Покрытие |
 |---|---:|---|---|
-| [`category-ru-whitelist`](./data-geosite/category-ru-whitelist) | 947 | `wildberries.ru`, `domlenta.ru`, `lenta.tech`, `ivi.tv`, `gosuslugi.ru` | Согласованный набор RU-сервисов и зависимостей через include |
+| [`category-ru-whitelist`](./data-geosite/category-ru-whitelist) | 948 | `wildberries.ru`, `domlenta.ru`, `lenta.tech`, `ivi.tv`, `gosuslugi.ru` | Согласованный набор RU-сервисов и зависимостей через include |
 | [`ru-whitelist-extended`](./data-geosite/ru-whitelist-extended) | 201 | `domlenta.ru`, `lenta.tech`, `full:lenta.digift.ru`, `ivi.tv`, `mymts.ru` | Дополнительные сервисы, включая Дом Лента, Иви, МТС, ретейл и госресурсы |
 | [`category-gov-ru`](./data-geosite/category-gov-ru) | 388 | `gov.ru`, `gosuslugi.ru`, `nalog.ru`, `cbr.ru`, `mos.ru` | Государственные, региональные и связанные социальные ресурсы |
 | [`category-ru`](./data-geosite/category-ru) | 111 | `ru`, `su`, `xn--p1ai`, `moscow`, `tatar` | Широкие RU-анкоры и доменные зоны; не точечный whitelist |
@@ -80,7 +80,7 @@ CDN и клиент могут кэшировать файлы. После об�
 | [`mailru-group`](./data-geosite/mailru-group) | 71 | `mail.ru`, `bk.ru`, `list.ru`, `mcs.st`, `bizmrg.com` | Mail.ru, почтовые и облачные домены, VK через include; отдельной mailru нет |
 | [`ok`](./data-geosite/ok) | 9 | `ok.me`, `ok.ru`, `odkl.ru`, `apiok.ru`, `mycdn.me` | Одноклассники и включённые API/CDN |
 | [`avito`](./data-geosite/avito) | 6 | `avito.ru`, `avito.st`, `avito.tech`, `autoteka.ru`, `domofond.ru` | Авито и включённые ресурсы |
-| [`x5`](./data-geosite/x5) | 35 | `x5.ru`, `5ka.ru`, `perekrestok.ru`, `chizhik.ru`, `abonementx5.ru` | X5, Пятёрочка, Перекрёсток, Чижик и сопутствующие сервисы |
+| [`x5`](./data-geosite/x5) | 36 | `x5.ru`, `5ka.ru`, `perekrestok.ru`, `chizhik.ru`, `abonementx5.ru` | X5, Пятёрочка, Перекрёсток, Чижик и сопутствующие сервисы |
 | [`dzen`](./data-geosite/dzen) | 2 | `dzen.ru`, `dzeninfra.ru` | Дзен |
 | [`rutube`](./data-geosite/rutube) | 4 | `rtbcdn.ru`, `rutube.ru`, `rutube.sport`, `rutubelist.ru` | Rutube и сопутствующие ресурсы |
 | [`okko`](./data-geosite/okko) | 7 | `okko.ru`, `okko.tv`, `okko.sport`, `okkoapi.tv`, `yotaplay.ru` | Okko, API и сопутствующие ресурсы |
